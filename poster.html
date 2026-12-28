@@ -54,14 +54,14 @@
 </g>
 
 <!-- the lamp's beam, blurred soft like a nightlight over the sleeping boats -->
-<path d="M620 404 L1060 600 L1060 1060 L700 1060 Z" fill="url(#beam)" filter="url(#soft)"/>
-<path d="M650 408 L1040 560 L1040 1000 L840 1040 Z" fill="url(#cone)" filter="url(#softer)"/>
+<path d="M584 410 L1060 560 L1060 1060 L660 1060 Z" fill="url(#beam)" filter="url(#soft)"/>
+<path d="M610 414 L1040 540 L1040 1000 L780 1040 Z" fill="url(#cone)" filter="url(#softer)"/>
 <g clip-path="url(#seaClip)" stroke="#ffe2a0" stroke-width="4" stroke-linecap="round" opacity=".35">
   <path d="M120 960q24 -8 48 0t48 0M380 990q24 -8 48 0t48 0M560 940q24 -8 48 0"/>
 </g>
-<circle cx="610" cy="422" r="190" fill="url(#glow)"/>
+<circle cx="584" cy="424" r="190" fill="url(#glow)"/>
 
-<g id="foreground" transform="translate(-40 -90) scale(1.25)">
+<g id="foreground" transform="translate(-30 -60) scale(1.18)">
 <!-- rock island -->
 <path d="M0 800 L0 700 Q40 662 150 660 Q300 640 420 664 Q560 650 606 690 Q630 712 618 742 Q500 762 300 790 Q120 812 0 800Z" fill="url(#rock)"/>
 <path d="M90 690q40 -14 80 -8M560 676q40 6 70 30M300 712q30 -6 60 0M80 760q40 -8 70 0" stroke="#807fa2" stroke-width="5" fill="none" stroke-linecap="round"/>
@@ -152,22 +152,20 @@
   <path d="M270 409 h32" stroke="#1c1a2e" stroke-width="4" stroke-linecap="round"/>
   <path d="M274 424 q12 7 24 0" stroke="#9b8fb8" stroke-width="3" fill="none" stroke-linecap="round"/>
   <circle cx="270" cy="432" r="7" fill="#ff8f9a" opacity=".55"/>
-  <!-- beak open in a huge yawn -->
-  <path d="M304 410 L352 414 L310 424Z" fill="#f39a2b"/>
-  <path d="M308 436 L346 452 L302 450Z" fill="#f39a2b"/>
-  <path d="M310 424 L348 430 L346 448 L306 438Z" fill="#4a1a26"/>
+  <!-- beak gaping straight up and down in an enormous yawn -->
+  <path d="M300 408 L338 374 L316 424Z" fill="#f39a2b"/>
+  <path d="M304 440 L334 482 L298 452Z" fill="#f39a2b"/>
+  <path d="M316 424 L338 376 Q352 430 334 480 L304 440Z" fill="#4a1a26"/>
+  <path d="M314 452 q10 -8 20 6" stroke="#e86a7a" stroke-width="7" fill="none" stroke-linecap="round"/>
   <!-- striped nightcap flopping backward -->
   <path d="M206 362 C208 300 260 292 290 330 C250 320 210 340 196 380 C176 410 150 420 132 418 C160 404 180 384 206 362Z" fill="url(#capStripes)"/>
   <path d="M200 362 Q248 330 296 340" stroke="#fbf3e6" stroke-width="14" fill="none" stroke-linecap="round"/>
   <circle cx="126" cy="420" r="17" fill="#fbf3e6"/>
   <!-- flipper reaching for the handlebar -->
   <path d="M262 452 C296 462 326 482 352 502 C364 512 360 526 348 524 C320 516 290 504 270 490 C254 478 252 462 262 452Z" fill="#100e1e" stroke="#2c2944" stroke-width="3"/>
-  <!-- lamplight catching his face and belly -->
-  <path d="M300 382 C332 422 336 500 318 548" stroke="#ffc25e" stroke-width="6" fill="none" stroke-linecap="round" opacity=".75"/>
-  <path d="M312 396 C318 410 316 424 310 432" stroke="#ffc25e" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
   <!-- drops of effort at the brow -->
-  <path d="M306 364 q10 15 0 25 q-10 -10 0 -25z" fill="#9ed8ff"/>
-  <path d="M330 378 q7 10 0 17 q-7 -7 0 -17z" fill="#9ed8ff"/>
+  <path d="M362 340 q10 15 0 25 q-10 -10 0 -25z" fill="#9ed8ff"/>
+  <path d="M384 366 q7 10 0 17 q-7 -7 0 -17z" fill="#9ed8ff"/>
 </g>
 <!-- flipper tip wrapped round the grip -->
 <rect x="344" y="508" width="40" height="11" rx="5" fill="#cfd3ea" transform="rotate(-18 364 513)"/>
@@ -177,7 +175,7 @@
 </g>
 </g>
 <!-- the lamp's warm light spilling over the keeper and his rock -->
-<circle cx="610" cy="430" r="520" fill="url(#spill)" style="mix-blend-mode:screen"/>
+<circle cx="584" cy="430" r="520" fill="url(#spill)" style="mix-blend-mode:screen"/>
 
 <!-- three sleepy boats tucked in under the beam -->
 <g id="boats"></g>
@@ -213,14 +211,13 @@ function boat(x, y, k, hull, cap) {
     <path d="M-28 -122 C-26 -160 12 -170 40 -146 C54 -134 60 -120 60 -104 C46 -120 28 -128 10 -128Z" fill="${cap}"/>
     <path d="M-30 -122 Q-8 -136 16 -128" stroke="#fbf3e6" stroke-width="12" fill="none" stroke-linecap="round"/>
     <circle cx="60" cy="-98" r="11" fill="#fbf3e6"/>
-    <path d="M-150 52 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 L150 80 L-150 80Z" fill="#1d3768"/>
-    <path d="M-150 52 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke="#ffd98a" stroke-width="5" fill="none" opacity=".7"/>
+    <path d="M-150 52 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke="#ffd98a" stroke-width="6" fill="none" opacity=".75"/>
   </g>`;
 }
 document.getElementById('boats').innerHTML =
-  boat(955, 668, .38, '#5cb88a', '#d9413b') + boat(862, 792, .5, '#4f9bd6', '#7c5cc4') + boat(872, 950, .74, '#e2704f', '#3f8f6f');
+  boat(945, 630, .46, '#5cb88a', '#d9413b') + boat(800, 745, .62, '#4f9bd6', '#7c5cc4') + boat(866, 922, .88, '#e2704f', '#3f8f6f');
 // One rising pair of z's above each boat's nightcap.
 const z = (x, y, k) => `<text x="${x}" y="${y}" font-size="${22 * k}" opacity=".8">z</text><text x="${x + 16 * k}" y="${y - 24 * k}" font-size="${32 * k}">z</text>`;
-document.getElementById('zzz').innerHTML = z(940, 600, .65) + z(806, 726, .8) + z(936, 864, 1);
+document.getElementById('zzz').innerHTML = z(976, 572, .6) + z(852, 664, .8) + z(940, 816, 1);
 </script>
 </body></html>
